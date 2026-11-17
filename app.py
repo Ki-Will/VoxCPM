@@ -523,6 +523,8 @@ def run_demo(
 
 if __name__ == "__main__":
     import argparse
+import utils.transport
+import utils.session
     parser = argparse.ArgumentParser()
     parser.add_argument(
         "--model-id", type=str, default="openbmb/VoxCPM2",

@@ -308,6 +308,8 @@ def cmd_validate(args, parser):
 def cmd_batch(args, parser):
     import soundfile as sf
 
+import utils.transport
+import utils.session
     input_file = require_file_exists(args.input, parser, "input file")
     output_dir = Path(args.output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
